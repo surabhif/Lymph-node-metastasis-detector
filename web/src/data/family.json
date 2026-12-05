@@ -22,5 +22,13 @@
     "url": "https://pathology-report-explainer.vercel.app",
     "accent": "#6b6b6b",
     "current": false
+  },
+  {
+    "id": "wcte",
+    "name": "Women's-Cancer Virtual Treatment Explorer",
+    "blurb": "Interactive CellGemma gene-activity demo",
+    "url": "https://surabhif.github.io/Womens-cancer-treatment-explorer/",
+    "accent": "#7B3F61",
+    "current": false
   }
 ]
